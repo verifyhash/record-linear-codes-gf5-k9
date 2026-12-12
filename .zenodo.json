@@ -1,0 +1,20 @@
+{
+  "title": "Five New Record Linear Codes over GF(5) of Dimension 9: [57, 9, 36]_5 and Derived [54, 9, 33]_5, [55, 9, 34]_5, [56, 9, 35]_5, [58, 9, 36]_5",
+  "upload_type": "dataset",
+  "description": "Explicit 9 x n generator matrices, compact algebraic Projective Irreducible Quasi-Twisted (PIQT) specification (m=19, prim_c=[3,4,2,0,1,0,3,3,3], shifts=[0,16580,22383]), and standalone exhaustive C++20 and Python verifiers (checking all 5^9 - 1 = 1,953,124 nonzero codewords) establishing a new record linear code over GF(5): [57, 9, 36]_5 (improving codetables.de lower bound 35 -> 36, upper 39, exact A_36=6,840) together with four derived codetables.de improvements: [58, 9, 36]_5 (35 -> 36), [56, 9, 35]_5 (34 -> 35), [55, 9, 34]_5 (33 -> 34), and [54, 9, 33]_5 (32 -> 33).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "coding theory",
+    "linear codes",
+    "GF(5)",
+    "quasi-twisted codes",
+    "codetables.de"
+  ],
+  "license": "mit",
+  "version": "1.0.0"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these GF(5) linear codes or generator matrices, please cite this release."
+title: "Five New Record Linear Codes over GF(5) of Dimension 9: [57, 9, 36]_5 and Derived [54, 9, 33]_5, [55, 9, 34]_5, [56, 9, 35]_5, [58, 9, 36]_5"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/record-linear-codes-gf5-k9"
+keywords:
+  - coding theory
+  - linear codes
+  - quasi-twisted codes
+  - GF(5)
+  - minimum distance
+  - codetables.de
